@@ -1,0 +1,81 @@
+/* ==================== APPOINTMENT PAGE STYLES ==================== */
+/* appointment.css - Appointment form styles */
+
+#appointment {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+#appointment h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+/* Form Styles */
+#appointment-form {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+#appointment-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+    font-size: 1rem;
+}
+
+#appointment-form input,
+#appointment-form select {
+    width: 100%;
+    padding: 0.9rem;
+    margin-bottom: 1.5rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+#appointment-form input:focus,
+#appointment-form select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+#appointment-form select {
+    cursor: pointer;
+    background: white;
+}
+
+#appointment-form button {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* ==================== RESPONSIVE APPOINTMENT ==================== */
+@media (max-width: 768px) {
+    #appointment {
+        margin: 2rem auto;
+    }
+
+    #appointment h2 {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #appointment-form {
+        padding: 2rem 1.5rem;
+    }
+
+    #appointment-form input,
+    #appointment-form select {
+        padding: 0.8rem;
+    }
+}

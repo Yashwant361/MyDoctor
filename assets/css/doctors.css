@@ -1,0 +1,82 @@
+/* ==================== DOCTORS SECTION STYLES ==================== */
+/* doctors.css - Doctor cards and grid styles */
+
+#doctors {
+    padding: 4rem 1.5rem;
+    background: #fff;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#doctors h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* Doctor Card Styles */
+.doctors-card,
+.doctor-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.doctors-card:hover,
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.doctors-card img,
+.doctor-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    object-fit: cover;
+    border: 4px solid var(--primary);
+}
+
+.doctors-card h3,
+.doctor-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+.doctors-card p,
+.doctor-card p {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+/* ==================== RESPONSIVE DOCTORS ==================== */
+@media (max-width: 768px) {
+    #doctors {
+        padding: 3rem 1.5rem;
+    }
+
+    #doctors h2 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+
+    .doctor-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}

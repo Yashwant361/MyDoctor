@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwasthCare - Appointment</title>
+    <!-- CSS files -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/appointment.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">SwasthCare</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a class="active" href="appointment.html">Appointment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn" id="menu-btn">☰</div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="appointment">
+            <h2>Book an Appointment</h2>
+
+            <form id="appointment-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="doctor">Select Doctor</label>
+                <select id="doctor" name="doctor" required>
+                    <option value="">-- Select Doctor --</option>
+                    <option value="Dr. Ananya Sharma">Dr. Ananya Sharma - Cardiologist</option>
+                    <option value="Dr. Rajesh Gupta">Dr. Rajesh Gupta - Neurologist</option>
+                    <option value="Dr. Meera Nair">Dr. Meera Nair - Pediatrician</option>
+                    <option value="Dr. Priya Menon">Dr. Priya Menon - Dermatologist</option>
+                </select>
+
+                <label for="date">Appointment Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <button type="submit" class="btn">Submit Appointment</button>
+            </form>
+
+        </section>
+    </main>
+    
+    <footer>
+       <p>&copy; 2025 SwasthCare. All Rights Reserved. Developed and Maintain by RayCrop Inc.</p>
+
+    <script src="js/dark-mode.js"></script> <!-- NEW -->
+    <script src="js/navbar.js"></script>
+    <script src="js/appointment.js"></script>
+</body>
+
+</html>
+
+<!-- 
+C:\Users\yashw\Desktop\MyDoctor\ClinicAssist AI\index.html
+
+-->
